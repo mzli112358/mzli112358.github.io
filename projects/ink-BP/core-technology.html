@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>墨有引力｜核心技术说明</title>
-  <link rel="stylesheet" href="materials.css?v=2">
+  <link rel="stylesheet" href="materials.css?v=3">
 </head>
 <body>
   <header class="project-header">
@@ -24,6 +24,10 @@
       <h2>01 · 自然运笔采集</h2>
       <p>用手持数位毛笔采集笔法，避免让书写者改握遥操手柄。首版六面视觉标记已逐面实测识别；新版惯性传感器在静置测试中以约 400 Hz 采集，未见丢帧或校验错误。这是惯性采样速率，不是融合后的位姿输出速率。</p>
       <p>纸面标定、视觉惯性融合、力测量与真机回放均已验证。力测量用于记录提按变化；不把笔杆位姿或轴向力直接等同于真实笔毫接触位置或纸面法向力。</p>
+      <figure class="material-figure">
+        <a href="../../assets/simulation/digital-brush-exploded.png"><img src="../../assets/simulation/digital-brush-exploded.png" width="2000" height="1700" loading="lazy" alt="数位斗笔的装配图、剖视图和爆炸图"></a>
+        <figcaption>数位斗笔结构设计：左为装配，中为剖视，右为爆炸图。点击可查看原图。</figcaption>
+      </figure>
     </section>
     <section>
       <h2>02 · 个性化字形与轨迹规划</h2>
@@ -32,6 +36,11 @@
     <section>
       <h2>03 · 仿真、真机与成品反馈</h2>
       <p>在仿真中检查轨迹和关节约束，再下发真机；B601-RS 使用有界六轴逆解完成蘸墨、捋锋和写字。将纸面成品与目标对照，反馈修正后续书写。SO-101 和 B601-RS 均已跑通从采集到成品反馈修正的闭环。</p>
+      <video class="demo demo-sim" controls playsinline preload="none" width="1280" height="960" poster="../../assets/images/ink/b601-rs-yong-poster.jpg" aria-label="B601-RS 写永字仿真">
+        <source src="../../assets/simulation/b601_rs_brush_calligraphy_yong.mp4" type="video/mp4">
+        <a href="../../assets/simulation/b601_rs_brush_calligraphy_yong.mp4">观看 B601-RS 仿真视频</a>
+      </video>
+      <p class="caption">B601-RS 写「永」仿真（约 24 秒），非真机实拍。</p>
       <ul>
         <li><a href="../ink-gravity.html#footage">SO-101 真机演示</a></li>
         <li><a href="../ink-gravity.html#brush-simulation">B601-RS 写「永」仿真</a>（仿真视频，不作为真机实拍）</li>

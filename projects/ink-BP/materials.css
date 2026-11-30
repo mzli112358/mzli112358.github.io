@@ -29,3 +29,13 @@ h1 { font-size: clamp(2.65rem, 8vw, 4rem); margin: 0; }
 section { margin: 1.75rem 0; }
 li + li { margin-top: .45rem; }
 footer { margin-top: 2rem; }
+.demo, .material-figure img { display: block; width: 100%; height: auto; border-radius: .4rem; }
+.demo { background: #161612; }
+.demo-real { aspect-ratio: 16 / 9; }
+.demo-sim { aspect-ratio: 4 / 3; }
+.material-figure { margin: 1rem 0; }
+.caption, .material-figure figcaption { margin: .45rem 0 1rem; color: #51483e; }
+.team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 1rem; }
+.team-grid figure { margin: 0; padding: .8rem; background: #efe5d9; border-radius: .4rem; }
+.team-grid img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: .3rem; }
+.team-grid figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem .65rem; margin-top: .45rem; }
