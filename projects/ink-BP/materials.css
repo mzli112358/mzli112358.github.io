@@ -23,6 +23,25 @@ nav a[aria-current="page"] { font-weight: 700; background: #efe5d9; border-radiu
 .event { color: var(--accent); font-weight: 700; font-size: clamp(1rem, 2.6vw, 1.25rem); line-height: 1.45; margin: 0 0 .65rem; }
 .project-name { font-size: clamp(1.2rem, 3vw, 1.55rem); font-weight: 700; margin: .25rem 0; }
 .summary { margin: .45rem 0 0; }
+.project-header .hero-strip {
+  display: grid;
+  grid-template-columns: 1.779fr 1.333fr;
+  gap: 8px;
+  align-items: stretch;
+  margin: 1rem 0 0;
+}
+.project-header .hero-strip figure { margin: 0; }
+.project-header .hero-strip img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: .4rem;
+}
+@media (max-width: 560px) {
+  .project-header .hero-strip { grid-template-columns: 1fr; }
+  .project-header .hero-strip img { height: auto; }
+}
 h1, h2 { line-height: 1.3; }
 h1 { font-size: clamp(2.65rem, 8vw, 4rem); margin: 0; }
 .document-title { font-size: 1.35rem; margin: 1.25rem 0; color: var(--accent); }
@@ -35,6 +54,13 @@ footer { margin-top: 2rem; }
 .demo-sim { aspect-ratio: 4 / 3; }
 .material-figure { margin: 1rem 0; }
 .caption, .material-figure figcaption { margin: .45rem 0 1rem; color: #51483e; }
+.compare-figure { margin: 1rem 0 .35rem; }
+.compare-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .4rem;
+}
 .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 1rem; }
 .team-grid figure { margin: 0; padding: .8rem; background: #efe5d9; border-radius: .4rem; }
 .team-grid img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: .3rem; }
